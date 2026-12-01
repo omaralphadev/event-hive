@@ -9,7 +9,6 @@
 link
 
 ### ✅ Interview video
-https://youtu.be/ZHdmE7Iv6Mk
 
 <a href="https://youtu.be/ZHdmE7Iv6Mk" target="_blank">https://youtu.be/ZHdmE7Iv6Mk</a>
 
