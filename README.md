@@ -3,7 +3,7 @@
 ## Assignment submitables
 ### ✅ Github Repo
 
-<a href="https://github.com/omaralphadev/event-hive.git" target="_blank" rel="noopener noreferrer">https://github.com/omaralphadev/event-hive.git</a>
+<a href="https://github.com/omaralphadev/event-hive.git" target="_blank">https://github.com/omaralphadev/event-hive.git</a>
 
 ### ✅ Live deployed link
 link
