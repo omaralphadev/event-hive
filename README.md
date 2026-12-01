@@ -11,6 +11,8 @@ link
 ### ✅ Interview video
 https://youtu.be/ZHdmE7Iv6Mk
 
+<a href="https://youtu.be/ZHdmE7Iv6Mk" target="_blank">https://youtu.be/ZHdmE7Iv6Mk</a>
+
 ## Overview
 
 **EventHive** is an event management application designed to simplify the process of creating, discovering, and booking events. It provides a platform where organizers can publish and manage events while attendees can explore available events and book tickets according to their preferences.
