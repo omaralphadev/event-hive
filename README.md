@@ -6,7 +6,7 @@
 <a href="https://github.com/omaralphadev/event-hive.git" target="_blank">https://github.com/omaralphadev/event-hive.git</a>
 
 ### ✅ Live deployed link
-<a href="https://eventhive-practiceteam.vercel.app/api/v1" target="_blank">https://eventhive-practiceteam.vercel.app/api/v1</a>
+<a href="https://eventhive-practiceteam.vercel.app" target="_blank">https://eventhive-practiceteam.vercel.app</a>
 
 ### ✅ Interview video
 
