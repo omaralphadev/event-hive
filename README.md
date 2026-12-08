@@ -1,16 +1,5 @@
 # Event Hive API Documentation
 
-## Assignment submitables
-### ✅ Github Repo
-
-<a href="https://github.com/omaralphadev/event-hive.git" target="_blank">https://github.com/omaralphadev/event-hive.git</a>
-
-### ✅ Live deployed link
-<a href="https://eventhive-practiceteam.vercel.app" target="_blank">https://eventhive-practiceteam.vercel.app</a>
-
-### ✅ Interview video
-
-<a href="https://youtu.be/ZHdmE7Iv6Mk" target="_blank">https://youtu.be/ZHdmE7Iv6Mk</a>
 
 ## Overview
 
